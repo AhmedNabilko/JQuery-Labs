@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta charset="utf-8">
+    <title>Lab 1</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div class="menu-bar">
+        <button id="btn-about" class="pink-btn">About</button>
+        <button id="btn-gallery" class="pink-btn">Gallery</button>
+        <button id="btn-services" class="pink-btn">Services</button>
+        <button id="btn-complain" class="pink-btn">Complain</button>
+    </div>
+    <div id="about-page" class="page">
+        <h2>About Us</h2>
+        <p>This is the about page.</p>
+    </div>
+
+    <div id="gallery-page" class="page hidden">
+        <h2>Gallery</h2>
+        <div class="slider-container">
+            <img id="gallery-img" src="./images/1.jpg" alt="Gallery Image">
+        </div>
+    </div>
+    
+<div id="services-page" class="page hidden">
+        <button class="pink-btn small-btn">Item 1</button>
+        <button class="pink-btn small-btn">Item 2</button>
+        <button class="pink-btn small-btn">Item 3</button>
+    </div>
+    <div id="complain-page" class="page hidden">
+        
+        <div id="form-box">
+            <form id="my-form">
+                <div class="input-row">
+                    <label>Name:</label>
+                    <input type="text" id="name-input">
+                </div>
+                <div class="input-row">
+                    <label>Email:</label>
+                    <input type="text" id="email-input">
+                </div>
+                <div class="input-row">
+                    <label>Phone:</label>
+                    <input type="text" id="phone-input">
+                </div>
+                <div class="input-row">
+                    <label>Complain:</label>
+                    <textarea id="complain-input"></textarea>
+                </div>
+                <div class="btn-container">
+                    <button type="button" id="send-btn">send</button>
+                </div>
+            </form>
+        </div>
+
+        <div id="preview-box" class="hidden">
+            <p>Your name is <span id="show-name"></span></p>
+            <p>Your email is <span id="show-email"></span></p>
+            <p>Your phone is <span id="show-phone"></span></p>
+            <p>Your complain is <span id="show-complain"></span></p>
+            <div class="btn-container">
+                <button type="button" id="edit-btn">Back to edit</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./jquery-4.0.0.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
