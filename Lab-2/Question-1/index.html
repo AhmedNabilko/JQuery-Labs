@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question-1</title>
+    <style>
+img{
+    position: relative;
+}        
+    </style>
+</head>
+<body>
+    <img src="../Images/12.gif" alt="car">
+<p>Current Left: <span id="val">0px</span></p>
+    <script src="../jquery-4.0.0.js"></script>
+    <script>
+         var elem = document.getElementsByTagName('img')[0]  
+        var left =  parseInt(getComputedStyle(elem).left      )
+        
+        setInterval(function(){
+            left+=100
+            elem.style.left = left+"px"
+          $("#val").text(left+"px");
+        },1000)
+        
+
+    </script>
+</body>
+</html>

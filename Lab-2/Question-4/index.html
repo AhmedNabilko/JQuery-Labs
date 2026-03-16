@@ -1,0 +1,69 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questoin-4</title>
+</head>
+<style>
+     .wrapper {
+            display: flex;
+            align-items: center;
+            gap: 500px;
+            margin-top: 40px;
+        }
+ .container {
+            width: 100px;
+            background-color: yellow;
+            padding: 5px;
+            text-align: center;
+            cursor: move; 
+            z-index: 10;  
+        }
+
+        .container img {
+            width: 100%; 
+        }
+
+        .container p {
+            margin: 5px 0 0 0;
+            color: blue;
+            font-size: 14px;
+        }
+</style>
+<body>
+    <h1>Droppables</h1>
+    <hr>
+    <div class="wrapper">
+
+<img id="hole" src="../Images/3.JPG" alt="hole">
+    
+    <div id="drag" class="container">
+            <img src="../Images/2.JPG" alt="">
+            <p>Drag Me</p> 
+        </div>
+    </div>
+    
+    <script src="../jquery-4.0.0.js"></script>
+     <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    
+    <script>
+        $(document).ready(function() {
+            
+            
+            $("#drag").draggable({
+                revert: "invalid"
+            });
+
+            
+            $("#hole").droppable({
+                accept: "#drag", 
+                drop: function(event, ui) {
+                    
+                    ui.draggable.fadeOut(500);
+                }
+            });
+
+        });
+    </script>
+</body>
+</html>

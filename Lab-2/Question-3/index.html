@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question-3 (Bonus)</title>
+    <style>
+        body {
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+
+        #flower {
+            
+            transform: scale(0.2) rotate(-45deg);
+            
+            
+            transition: transform 3s ease-in-out;
+            
+            margin: 50px;
+        }
+
+        
+        #btnAnimate {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <img id="flower" src="../Images/1.jpg" alt="Flower">
+<button id = "btnAnimate">Scale & Rotate</button>
+    <script src="../jquery-4.0.0.js"></script>
+    <script>
+     $(document).ready(function() {
+            $("#btnAnimate").click(function(){
+           
+                $("#flower").css("transform", "scale(1) rotate(0deg)");
+            });
+        });
+    </script>
+</body>
+</html>
